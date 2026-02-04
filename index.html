@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>วัฒนธรรมล้านนา - หน้าหลัก</title>
+  <meta name="description" content="แนะนำวัฒนธรรมล้านนา: ประวัติ, ศิลปะ, เทศกาล, อาหาร และสถาปัตยกรรม พร้อมแยกหน้าแต่ละหัวข้อและระบบค้นหา" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="logo-mark">
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M32 6 L50 24 H14 Z" fill="#f4b95a"/><path d="M14 24 L32 54 L50 24" fill="#b8863a" opacity="0.95"/></svg>
+        <div>
+          <h1>วัฒนธรรมล้านนา</h1>
+          <p class="tagline">สำรวจ ประวัติ ศิลปะ และขนบธรรมเนียมของภาคเหนือแบบเข้าใจง่าย</p>
+        </div>
+      </div>
+      <nav class="main-nav">
+        <a class="btn" href="history.html">ประวัติ</a>
+        <a class="btn" href="art.html">ศิลปะ</a>
+        <a class="btn" href="festivals.html">เทศกาล</a>
+        <a class="btn" href="cuisine.html">อาหาร</a>
+        <a class="btn" href="architecture.html">สถาปัตยกรรม</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero hero--big">
+      <div class="hero-inner">
+        <h2>ทำความรู้จักล้านนา</h2>
+        <p>ล้านนาเป็นภูมิภาคที่มีเอกลักษณ์ทางวัฒนธรรม ทั้งภาษา ประเพณี ศิลปกรรม และสถาปัตยกรรม — ค้นหาโดยใช้ตัวกรองด้านล่าง</p>
+        <span class="hero-ornament" aria-hidden="true"></span>
+
+
+      </div>
+    </section>
+
+      <input type="radio" id="filter-all" name="filter" checked>
+      <label class="filter-label" for="filter-all">ทั้งหมด</label>
+
+      <input type="radio" id="filter-history" name="filter">
+      <label class="filter-label" for="filter-history">ประวัติ</label>
+
+      <input type="radio" id="filter-art" name="filter">
+      <label class="filter-label" for="filter-art">ศิลปะ</label>
+
+      <input type="radio" id="filter-festivals" name="filter">
+      <label class="filter-label" for="filter-festivals">เทศกาล</label>
+
+      <input type="radio" id="filter-cuisine" name="filter">
+      <label class="filter-label" for="filter-cuisine">อาหาร</label>
+
+      <input type="radio" id="filter-architecture" name="filter">
+      <label class="filter-label" for="filter-architecture">สถาปัตยกรรม</label>
+
+    <section class="topics-grid">
+      <article class="card history">
+        <img src="ประวัติ/ประวัติ.png">
+        <h3>ประวัติ</h3>
+        <p>ต้นกำเนิด ก่อตั้งอาณาจักรล้านนา และเหตุการณ์สำคัญตั้งแต่สมัยพญามังรายจนถึงการปกครองในยุคใหม่</p>
+        <a class="btn small" href="history.html">อ่านเพิ่มเติม</a>
+      </article>
+
+      <article class="card art">
+        <img src="ศิลป/ภาพ.png">
+        <h3>ศิลปะ</h3>
+        <p>ผ้าทอ แกะสลัก งานเงิน และจิตรกรรมฝาผนังที่สะท้อนความเชื่อและวิถีชีวิต</p>
+        <a class="btn small" href="art.html">อ่านเพิ่มเติม</a>
+      </article>
+
+      <article class="card festivals">
+        <img src="เทศกาล/yipeng.jpg">
+        <h3>เทศกาล</h3>
+        <p>ยี่เป็ง ลอยกระทงแบบล้านนา สงกรานต์ และพิธีประจำปีที่จัดขึ้นในชุมชน</p>
+        <a class="btn small" href="festivals.html">อ่านเพิ่มเติม</a>
+      </article>
+
+      <article class="card cuisine">
+        <img src="อาหาร/ไส้อั่ว.jng.jpg">
+        <h3>อาหาร</h3>
+        <p>ข้าวซอย ไส้อั่ว น้ำพริกอ่อง และรสชาติเฉพาะของพื้นที่เหนือ</p>
+        <a class="btn small" href="cuisine.html">อ่านเพิ่มเติม</a>
+      </article>
+
+      <article class="card architecture">
+        <img src="ศิลป/สปก.png">
+        <h3>สถาปัตยกรรม</h3>
+        <p>รูปแบบวัดล้านนา โบสถ์ เจดีย์ และบ้านไม้สักที่สะท้อนภูมิปัญญาท้องถิ่น</p>
+        <a class="btn small" href="architecture.html">อ่านเพิ่มเติม</a>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>สร้างเพื่อแสดงตัวอย่างเว็บไซต์วัฒนธรรมล้านนา • เนื้อหาจัดเรียงไม่ซ้ำกันในแต่ละหน้า</p>
+      <p class="muted">&copy; 2026 วัฒนธรรมล้านนา</p>
+    </div>
+  </footer>
+</body>
+</html>
